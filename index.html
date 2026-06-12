@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="shortcut icon" href="img/Logo-SMKN6JKT-HD.png" type="image/x-icon">
+    <title>Perpustakaan SMK Negeri 6 Jakarta</title>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="img/Logo-SMKN6JKT-HD.png" alt="Logo SMKN 6 Jakarta">
+            <span>PERPUSTAKAAN SMKN 6 JAKARTA</span>
+        </div>
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="profil.html">Profil</a></li>
+                <li><a href="e-book.html">E-Book</a></li>
+                <li><a href="kontak.html">Kontak</a></li>
+                <div class="login-button"><a href="detail_pengguna.html"><i class="fa fa-user"></i></a></div>
+            </ul>
+        </nav>
+    </header>
+    <div class="beranda">
+        <img class="buku1" src="img/buku1.png" alt="Buku">
+        <div class="judul">
+        <h1>Selamat Datang di Perpustakaan</h1>
+        <h1>SMK Negeri 6 Jakarta</h1><br>
+        <h2>Temukan buku favoritmu dengan mudah!</h2>
+        </div>
+        <div class="search-box">
+            <input type="text" placeholder="Cari buku...">
+            <button><i class="fas fa-search"></i></button>
+        </div>
+    </div>
+    <div class="info-perpustakaan">
+        <div class="info">
+            <img src="img/buku2.png" alt="Buku">
+            <p>Perpustakaan ini memiliki lebih dari 10.000 koleksi buku dari berbagai genre dan era.</p>
+        </div>
+        <div class="info">
+            <img src="img/buku3.png" alt="Buku">
+            <p>Berdiri sejak 1997, menjadi saksi perkembangan komunitas dan pengetahuan.</p>
+        </div>
+        <div class="info">
+            <img src="img/buku4.png" alt="Buku">
+            <p>Ruang diskusi, area belajar, dan akses digital lengkap buat mendukung kegiatanmu.</p>
+        </div>
+    </div>
+    <div class="beranda-2">
+        <img src="img/buku5.png" alt="Buku">
+        <div class="desc">
+            <h2>Di Setiap Halaman Ada Cerita, Di Setiap Kunjungan Ada Pengetahuan Baru</h2>
+            <p>Perpustakaan bukan sekadar tempat meminjam buku. Ini adalah ruang di mana setiap 
+            kunjungan membawamu menemukan perspektif baru, menyalakan rasa ingin tahu, 
+            dan membuka wawasan yang lebih luas.</p>
+        </div>
+    </div>
+    <div class="judul-container">
+        <h3>Berita Terkini</h3>
+    </div>
+    <div class="bagian-berita">
+        <div class="berita">
+            <img src="data:image/jpeg;base64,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" alt="Perpustakaan">
+            <p>— 15 Januari 2025 —</p>
+            <h2>Perpustakaan SMK Negeri 6 Jakarta Raih Penghargaan sebagai Perpustakaan Sekolah terbaik</h2>
+                
+        </div>
+        <div class="berita">
+            <img src="https://plus.unsplash.com/premium_photo-1750698147345-cff9c5c62da5?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDY1fHx8ZW58MHx8fHx8" alt="Perpustakaan">
+            <p>— 16 Febuari 2025 —</p>
+            <h2>SMK Negeri 6 Jakarta Tingkatkan Fasilitas Perpustakaan untuk Mendukung Kegiatan Belajar</h2>
+            <a href="#" class="button">Detail</a>
+        </div>
+        <div class="berita">
+            <img src="https://plus.unsplash.com/premium_photo-1764687716408-966a2c823d57?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDU0fHx8ZW58MHx8fHx8" alt="Perpustakaan">
+            <p>— 17 Maret 2025 —</p>
+            <h2>Digitalisasi Perpustakaan di SMK Negeri 6 Jakarta: Langkah Menuju Sekolah Berbasis Teknologi</h2>
+            <a href="#" class="button">Detail</a>
+        </div>
+    </div>
+    <div class="judul-container">
+        <h3>Buku Terbaru</h3>
+    </div>
+    <div class="list-buku">
+        <div class="buku">
+            <img src="img\rumah-untuk-alie.jpeg" alt="Rumah Untuk Alie">
+            <h2>Rumah Untuk Alie</h2>
+            <a href="detail-rumah.html" class="button">Detail</a>
+        </div>
+        <div class="buku">
+            <img src="img\25780km.jpg" alt="2,758.0km">
+            <h2>2,578.0km</h2>
+            <a href="detail-25780km.html" class="button">Detail</a>
+        </div>
+        <div class="buku">
+            <img src="img\hilmy-milan.jpg" alt="Hilmy Milan">
+            <h2>Hilmy Milan</h2>
+            <a href="detail-hilmy.html" class="button">Detail</a>
+        </div>
+        <div class="buku">
+            <img src="img\kost-pak-raden.jpeg" alt="Kost Pak Raden">
+            <h2>Kost Pak Raden</h2>
+            <a href="detail-kost.html" class="button">Detail</a>
+        </div>
+        <div class="buku">
+            <img src="img/malioboro.jpg" alt="Malioboro at Midnight">
+            <h2>Malioboro at Midnight</h2>
+            <a href="detail-malioboro.html" class="button">Detail</a>
+        </div>
+        <div class="buku">
+            <img src="img\hello-globantara.jpeg" alt="Hello Globantara">
+            <h2>Hello Globantara</h2>
+            <a href="detail-hello.html" class="button">Detail</a>
+        </div>
+        <div class="buku">
+            <img src="img\summer-in-seoul.jpeg" alt="Summer In Seoul">
+            <h2>Summer In Seoul</h2>
+            <a href="detail-summer.html" class="button">Detail</a>
+        </div>
+        <div class="buku">
+            <img src="img\laut-bercerita.jpg" alt="Laut Bercerita">
+            <h2>Laut Bercerita</h2>
+            <a href="detail-laut.html" class="button">Detail</a>
+        </div>
+        <div class="buku">
+            <img src="img\infinity-love.jpg" alt="Infinity Love">
+            <h2>Infinity Love</h2>
+            <a href="detail-infinity.html" class="button">Detail</a>
+        </div>
+        <div class="buku">
+            <img src="img\ayahku.jpg" alt="Ayahku (Bukan) Pembohong">
+            <h2>Ayahku (Bukan) Pembohong</h2>
+            <a href="detail-ayahku.html" class="button">Detail</a>
+        </div>
+    </div>
+    <div class="judul-container">
+        <h3>Rekomendasi Bacaan</h3>
+    </div>
+    <div class="list-buku">
+        <div class="buku">
+            <img src="img\ayahku.jpg" alt="Ayahku (Bukan) Pembohong">
+            <h2>Ayahku (Bukan) Pembohong</h2>
+            <a href="detail-ayahku.html" class="button">Detail</a>
+        </div>
+        <div class="buku">
+            <img src="img\infinity-love.jpg" alt="Infinity Love">
+            <h2>Infinity Love</h2>
+            <a href="detail-infinity.html" class="button">Detail</a>
+        </div>
+        <div class="buku">
+            <img src="img\laut-bercerita.jpg" alt="Laut Bercerita">
+            <h2>Laut Bercerita</h2>
+            <a href="detail-laut.html" class="button">Detail</a>
+        </div>
+        <div class="buku">
+            <img src="img\summer-in-seoul.jpeg" alt="Summer In Seoul">
+            <h2>Summer In Seoul</h2>
+            <a href="detail-summer.html" class="button">Detail</a>
+        </div>
+        <div class="buku">
+            <img src="img\hello-globantara.jpeg" alt="Hello Globantara">
+            <h2>Hello Globantara</h2>
+            <a href="detail-hello.html" class="button">Detail</a>
+        </div>
+        <div class="buku">
+            <img src="img\malioboro.jpg" alt="Malioboro at Midnight">
+            <h2>Malioboro at Midnight</h2>
+            <a href="detail-malioboro.html" class="button">Detail</a>
+        </div>
+        <div class="buku">
+            <img src="img\kost-pak-raden.jpeg" alt="Kost Pak Raden">
+            <h2>Kost Pak Raden</h2>
+            <a href="detail-kost.html" class="button">Detail</a>
+        </div>
+        <div class="buku">
+            <img src="img\hilmy-milan.jpg" alt="Hilmy Milan">
+            <h2>Hilmy Milan</h2>
+            <a href="detail-hilmy.html" class="button">Detail</a>
+        </div>
+        <div class="buku">
+            <img src="img\25780km.jpg" alt="2,758.0km">
+            <h2>2,578.0km</h2>
+            <a href="detail-25780km.html" class="button">Detail</a>
+        </div>
+        <div class="buku">
+            <img src="img\rumah-untuk-alie.jpeg" alt="Rumah Untuk Alie">
+            <h2>Rumah Untuk Alie</h2>
+            <a href="detail-rumah.html" class="button">Detail</a>
+        </div>
+    </div>
+    <div class="judul-container">
+        <h3>Hubungi Kami</h3>
+    </div>
+    <section class="kontak">
+        <form action="#" method="post">
+            <label for="name">Nama</label>
+            <input type="text" id="name" name="name" placeholder="Nama Lengkap" required>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Alamat Email" required>
+            <label for="message">Pesan</label>
+            <textarea id="message" name="message" rows="7" placeholder="Masukkan Pesan" required></textarea>
+            <button type="submit">Kirim</button>
+        </form>
+    </section>
+    <br><br>
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <img src="img/Logo-SMKN6JKT-HD.png" alt="Logo SMKN 6 Jakarta">
+                <div class="alamat">
+                    <h2>Perpustakaan SMKN 6 Jakarta</h2>
+                    <p>Jl. Prof. Joko Sutono SH No.2A, RT.1/RW.2, Melawai, Kec. Kebayoran Baru, Jakarta Selatan - Indonesia 12160.</p>
+                </div>
+            </div>
+            <div class="footer-content">
+                <div class="waktu-layanan">
+                    <h2>Waktu Layanan</h2>
+                    <p>Senin -Jumat</p>
+                    <p>06.30 - 14.30 WIB</p>
+                    <p>Istirahat 12.00 - 12.30 WIB</p>    
+                </div>
+            </div>
+            <div class="footer-content">
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/smkn6jkt/"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.tiktok.com/@smkn6jkt"><i class="fab fa-tiktok"></i></a>
+                    <a href="https://www.youtube.com/@smknegeri6jakarta"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        <div class="copyright">
+            <p>© 2025 Perpustakaan SMK Negeri 6 Jakarta</p>
+        </div>
+    </footer>
+</body>
+</html>

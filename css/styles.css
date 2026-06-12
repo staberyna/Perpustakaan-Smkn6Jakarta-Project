@@ -1,0 +1,970 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8f9fa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    flex-direction: column;
+}
+
+header {
+    background: linear-gradient(45deg,#0a4583, #0A5EB0, #2196F3);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    margin-left: 5px;
+}
+
+.logo img {
+    height: 50px;
+    margin-right: 10px;
+}
+
+.logo span {
+    color: white;
+    font-weight: 300;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-right: 20px;
+}
+
+.navbar ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar ul li {
+    list-style: none;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #cbe4fe;
+    text-shadow: 0px 2px 10px rgba(0, 0, 0, 0.2);
+    font-weight: 600;
+    padding: 8px 13.5px;
+    position: relative;
+}
+
+.navbar ul li a:hover {
+    color: white;
+}
+
+.navbar .login-button a {
+    text-decoration: none;
+    font-size: 14px;
+    padding: 5px 9px;
+    border: none;
+    border-radius: 100px;
+    cursor: pointer;
+    display: inline-block;
+    transition: all 0.3s ease-in-out;
+    margin-left: 10px;
+    background-color: #2196F3;
+    color: #f8f9fa;
+    border: 1.5px solid #f8f9fa;
+}
+
+.navbar .login-button a:hover {
+    color: #2196F3;
+    background-color: #f8f9fa;
+    border: 1.5px solid #f8f9fa;
+}
+
+.login-container {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    width: 400px;
+}
+
+.login-container img {
+    margin-left: 130px;
+}
+
+.login-container h2 {
+    text-align: center;
+    font-size: 20px;
+    color: #333;
+    margin-bottom: 40px;
+}
+
+.login-container a {
+    display: flex;
+    justify-content: center;
+    font-size: 15px;
+    text-decoration: none;
+    color: #555;
+}
+
+.login-container span {
+    margin-left: 4px;
+    color: #0A5EB0;
+}
+
+.input-group {
+    margin-bottom: 25px;
+}
+
+.input-group label {
+    display: block;
+    color: #333;
+    font-size: 14px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.login-btn a {
+    text-decoration: none;
+    font-size: 17px;
+    color: white;
+    display: flex;
+    justify-content: center;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: none;
+    background-color: #0A5EB0;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.login-btn:hover {
+    background-color: #094e94;
+}
+
+.signup-container {
+    width: 800px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: white;
+    box-shadow: 0 0 10px #ccc;
+    border-radius: 10px;
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+    font-family: Arial, sans-serif;
+}
+
+.signup-container a {
+    display: flex;
+    justify-content: center;
+    font-size: 15px;
+    text-decoration: none;
+    color: #555;
+}
+
+.signup-container span {
+    margin-left: 4px;
+    color: #0A5EB0;
+}
+
+.signup-btn {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: none;
+    background-color: #0A5EB0;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.signup-btn:hover {
+    background-color: #094e94;
+}
+
+.signup-btn a {
+    text-decoration: none;
+    font-size: 17px;
+    color: white;
+    display: flex;
+    justify-content: center;
+}
+
+.header {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.header img {
+    width: 150px;
+    margin: 40px 0 10px 0;
+}
+
+.header h2 {
+    font-size: 25px;
+    margin: 0;
+    text-align: center;
+    color: #333;
+}
+
+.form {
+    flex: 1.5;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+.beranda {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    text-align: left;
+    background: linear-gradient(100deg,#0a4583, #0A5EB0, #2196F3);
+    padding: 100px;
+    margin: 70px;
+    border-bottom-left-radius: 70px;
+    border-bottom-right-radius: 70px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    
+}
+
+.beranda .judul {
+    color: white;
+    margin-top: 60px;
+}
+
+.search-box {
+    margin: 20px 0;
+    display: flex;
+    justify-content: left;
+}
+
+.search-box input {
+    width: 47%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 25px 0 0 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    outline: none;
+    font-size: 1rem;
+}
+
+.search-box button {
+    padding: 10px 20px;
+    border: none;
+    background: #0A5EB0;
+    color: white;
+    border: 1px solid #ddd;
+    border-radius: 0 25px 25px 0;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.search-box button:hover {
+    background: #094e94;
+}
+
+.buku1 {
+    position: absolute;
+    right: 105px;
+    top: 80px;
+    width: 330px;
+    max-width: 100%;
+    transition: transform 0.3s ease-in-out;
+}
+
+.buku1:hover {
+    transform: scale(1.03);
+}
+
+.info-perpustakaan {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 50px;
+    padding: 20px;
+}
+
+.info {
+    text-align: center;
+    max-width: 300px;
+    padding: 15px 20px 25px 20px;
+    margin: 30px 0 0 0;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    background: white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.info:hover {
+    transform: translateY(-10px);
+}
+
+.info img {
+    width: 150px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.info p {
+    font-size: 15px;
+    color: #0A5EB0;
+    line-height: 1.5;
+}
+
+.beranda-2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 80%;
+    max-width: 2000px;
+    gap: 95px;
+    padding-top: 90px;
+    margin: 10px 0;
+}
+
+.beranda-2 img {
+    width: 330px;
+    transition: transform 0.3s ease-in-out;
+}
+
+.beranda-2 img:hover {
+    transform: scale(1.03);
+}
+
+.desc {
+    max-width: 580px;
+    text-align: left;
+}
+
+.desc h2 {
+    color: #0a4583;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.desc p {
+    font-size: 17px;
+    color: #555;
+    line-height: 1.8;
+}
+
+.judul-container {
+    text-align: center;
+    margin-top: 100px;
+}
+
+h3 {
+    text-align: center;
+    color: #0a4583;
+    font-size: 30px;
+    font-weight: bold;
+    position: relative;
+    display: inline-block;
+    margin: 0 0 20px 0;
+
+}
+
+h3::after {
+    content: "";
+    display: block;
+    width: 50%;
+    height: 3px;
+    background-color: #f3844c;
+    position: absolute;
+    left: 25%;
+    bottom: 3;
+}
+
+.bagian-berita {
+    display: flex;
+    gap: 60px;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.berita {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+    width: 310px;
+    padding-bottom: 15px;
+    text-align: center;
+    transition: transform 0.3s ease-in-out;
+}
+
+.berita:hover {
+    transform: scale(1.05);
+}
+
+.berita img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.berita p {
+    font-weight: 510;
+    font-size: 14px;
+    padding: 5px 5px;
+    color: rgb(152, 152, 152);
+}
+
+.berita h2 {
+    text-align: justify;
+    line-height: 22px;
+    font-size: 14px;
+    margin: 0 20px 10px;
+    color: #0a4583;
+}
+
+.bagian-berita a {
+    font-size: 13px;
+    text-decoration: none;
+    display: inline-block;
+    padding: 5px 12px;
+    background-color: white;
+    color: #0a4583;
+    border: 1.5px solid #0a4583;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.bagian-berita a:hover {
+    background-color: #0a4583;
+    color: white;
+    border: 1.5px solid #0a4583;
+}
+
+.list-buku {
+    display: flex;
+    gap: 15px;
+    width: 85%;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    margin: 0 auto;
+}
+
+.list-buku::-webkit-scrollbar {
+    display: none;
+}
+
+.buku {
+    scroll-snap-align: center;
+    min-width: 200px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 7px;
+    background: white;
+    text-align: center;
+}
+
+.buku:hover {
+    box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.3);
+    transition: 0.2s;
+}
+
+.buku img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.buku h2 {
+    color: #333;
+    font-size: 17px;
+    margin: 10px 0;
+}
+
+.buku a {
+    text-decoration: none;
+    display: inline-block;
+    padding: 4px 14px;
+    font-size: 14px;
+    background-color: #0A5EB0;
+    color: white;
+    border: 1.5px solid #0A5EB0;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.buku a:hover {
+    background-color: white;
+    color: #0A5EB0;
+    border: 1.5px solid #0A5EB0;
+}
+
+.profil {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.3); 
+    margin: 10px auto;
+    max-width: 80%;
+    overflow: hidden; 
+    box-sizing: border-box;
+    position: relative;
+    z-index: 1;
+}
+    
+.profil p {
+    text-align: justify;
+    font-size: 16px;
+    line-height: 2;
+    padding-left: 57px;
+    max-width: 94%;
+}
+
+.visi-misi {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-top: -40px;
+}
+
+.box-visi {
+   width: 35%;
+}
+
+.box-visi p {
+    line-height: 45px;
+}
+
+.box-misi {
+    width: 95%;
+    margin-right: 20px;
+}
+
+.search {
+    margin: 20px 0;
+    display: flex;
+    justify-content: left;
+}
+
+.search input {
+    width: 700px;
+    padding: 10px;
+    border: 2px solid #ddd;
+    border-radius: 25px 0 0 25px;
+    outline: none;
+    font-size: 1rem;
+}
+
+.search button {
+    padding: 10px 20px;
+    border: none;
+    background: #0A5EB0;
+    color: white;
+    border-radius: 0 25px 25px 0;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.search button:hover {
+    background: #094e94;
+}
+
+.kontak {
+    width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.kontak h2 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #152b69;
+}
+
+.kontak label {
+    font-weight: 600;
+    display: block;
+    margin: 10px 0;
+}
+
+.kontak input,
+.kontak textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.kontak button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    border: none;
+    background-color: #0A5EB0;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.kontak button:hover {
+    background-color: #094e94;
+}
+
+.detail {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    max-width: 1000px;
+    margin: auto;
+}
+
+.detail img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto 20px;
+    border-radius: 5px;
+    box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+.detail h1 {
+    font-size: 20px;
+    color: #333;
+    text-align: center;
+}
+
+.detail h2 {
+    font-size: 16px;
+    color: #444;
+    margin: 10px;
+    text-align: center;
+    line-height: 5px;
+}
+
+.detail p {
+    padding-top: 10px;
+    font-size: 15px;
+    color: #444;
+    line-height: 1.7;
+    text-align: justify;
+    margin-left: 50px;
+    max-width: 90%;
+}
+
+.detail a {
+    text-decoration: none;
+    display: block;
+    width: fit-content;
+    margin: 10px auto;
+    padding: 7px 35px;
+    font-size: 15px;
+    background-color: #0A5EB0;
+    color: white;
+    border: 1.5px solid #0A5EB0;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.detail a:hover {
+    background-color: white;
+    color: #0A5EB0;
+    border: 1.5px solid #0A5EB0;
+}
+
+.informasi {
+    margin: 50px 45px;
+    border-top: 1px solid #ddd;
+}
+
+.informasi h2 {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+.informasi table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.informasi td {
+    padding: 8px;
+    border-bottom: 1.5px solid #ddd;
+}
+
+.informasi .label {
+    font-weight: bold;
+    color: #555;
+    width: 30%;
+}
+
+.informasi a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.informasi a:hover {
+    text-decoration: underline;
+}
+
+.detail-pengguna {
+    width: 80%;
+    padding: 50px;
+    background-color: white;
+    box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.3); 
+    border-radius: 10px;
+}
+
+.detail-profil {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 0.5px solid #0A5EB0;
+    border-radius: 20px;
+    padding: 30px;
+}
+
+.icon-circle {
+    width: 55px;
+    height: 55px;
+    background-color: white;
+    border: 2px solid #0A5EB0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon-circle i {
+    font-size: 25px;
+    color: #0A5EB0;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.user-info h1 {
+    font-size: 18px;
+    margin: 0;
+    color: #0A5EB0;
+}
+
+.user-info p {
+    font-size: 13.5px;
+    font-weight: 600;
+    margin: 0;
+    color: gray;
+}
+
+.btn-logout a {
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+    padding: 5px 25px;
+    background-color: white;
+    color: #0A5EB0;
+    border: 1.5px solid #0A5EB0;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.btn-logout a:hover {
+    background-color: #0A5EB0;
+    color: white;
+}
+
+.detail-buku {
+    width: 100%;
+    border: 0.5px solid #0A5EB0;
+    border-radius: 20px;
+    padding-top: 30px;
+}
+
+.detail-buku h1 {
+    text-align: center;
+    color: #0a4583;
+    font-size: 25px;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.detail-buku h1::after {
+    content: "";
+    display: block;
+    width: 12%;
+    height: 3px;
+    background-color: #f3844c;
+    position: absolute;
+    left: 44%;
+    bottom: 3;
+}
+
+footer {
+    width: 100%;
+    background: #0A5EB0;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    max-width: 1160px;
+    margin: 0 auto;
+}
+
+.footer-content {
+    flex: 1;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.footer-content:first-child {
+    display: flex;
+    align-items: center;
+    text-align: left;
+}
+
+.footer-content img {
+    width: 100px;
+    margin-right: 20px;
+}
+
+.footer-content h2 {
+    font-size: 15px;
+    margin-bottom: 4px;
+}
+
+.footer-content p {
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.footer-content ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.footer-content a {
+    color: white;
+    font-size: 40px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-content a:hover {
+    color: #27578a;
+    transform: scale(1.1);
+}
+
+.waktu-layanan {
+    margin-top: 10px;
+}
+
+.waktu-layanan h1 {
+    font-size: 18px;
+}
+
+.waktu-layanan p {
+    font-size: 15px;
+    margin: 5px 0;
+}
+
+.social-icons {
+    text-align: center;
+    padding: 0;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding-top: 48px;
+}
+
+.social-icons li {
+    display: inline-block;
+    text-align: center;
+}
+
+.social-icons i {
+    color: white;
+    font-size: 28px;
+    border: 1.5px solid white;
+    border-radius: 50%;
+    padding: 12px;
+}
+
+.copyright {
+    text-align: center;
+    font-size: 14px;
+    margin-top: 20px;
+    width: 100%;
+}
